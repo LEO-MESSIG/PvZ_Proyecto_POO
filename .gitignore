@@ -1,0 +1,8 @@
+# Archivos que genera NetBeans al compilar
+build/
+dist/
+nbproject/private/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
